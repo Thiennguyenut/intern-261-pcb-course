@@ -12671,7 +12671,7 @@
 		(property "Reference" "U9"
 			(at -4.6082 1.2844 0)
 			(layer "F.SilkS")
-			(uuid "0e408696-5791-4d6c-a707-0bec3b5ff772")
+			(uuid "a670a796-5a43-4c40-a014-7e7a114d4818")
 			(effects
 				(font
 					(size 0.8 0.8)
@@ -12683,7 +12683,7 @@
 			(at 0 3.8 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "43d86301-eeba-4ad8-b453-a81e98fa1057")
+			(uuid "6990efbe-c2ce-47b4-8f4a-53c65fde1a11")
 			(effects
 				(font
 					(size 1 1)
@@ -12695,7 +12695,7 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1d4258c6-7584-4287-8531-9c9b9c9181b1")
+			(uuid "f4804e26-d41a-4c0b-b5f7-8e64fa79a553")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12706,7 +12706,7 @@
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c04332cf-e872-42b5-8802-58eb8d055549")
+			(uuid "43757d19-6a3d-4284-9db4-eaf0fd09ce15")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20830,7 +20830,7 @@
 			)
 		)
 	)
-	(footprint "Library.MLIoTLab:logo_lab"
+	(footprint "PCB_Task:logo_lab"
 		(layer "F.Cu")
 		(uuid "bb8beb77-fb6a-4e91-9c00-18a1cd46d749")
 		(at 133.2484 78.1812)
