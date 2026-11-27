@@ -1,0 +1,49 @@
+﻿Reference,Value,Footprint,Notes
+J1,DC 5.5x2.5 / CENTER +,,PCB jack: verify actual pin numbering and footprint before PCB.
+F1,1A / >=32VDC,,Select actual fuse and holder before PCB.
+D1,SS34-E3/57T,Diode_SMD:D_SMC,"Vishay SS34, 3A 40V, SMC. Do not substitute SMA without changing footprint."
+C1,47u / 35V,Capacitor_THT:CP_Radial_D6.3mm_P2.50mm,Polarized capacitor
+C2,100n / 50V,Capacitor_SMD:C_0805_2012Metric,Unpolarized capacitor
+TP1,VIN_PROT,TestPoint:TestPoint_Pad_D2.0mm,test point
+TP2,GND,TestPoint:TestPoint_Pad_D2.0mm,test point
+U1,AP63205WU-7,Package_TO_SOT_SMD:TSOT-23-6,"2A, 1.1MHz Buck DC/DC Converter, fixed 5.0V output voltage, TSOT-23-6"
+L1,4.7uH / >=3A,,"Shielded inductor: Irms >=3 A, Isat >=3.5 A, DCR <100 mOhm. Verify actual footprint."
+C4,100n / 25V,Capacitor_SMD:C_0805_2012Metric,Unpolarized capacitor
+C3,10u / 35V X7R,Capacitor_SMD:C_1210_3225Metric,Unpolarized capacitor
+C5,22u / 10V X7R,Capacitor_SMD:C_1210_3225Metric,Unpolarized capacitor
+C6,22u / 10V X7R,Capacitor_SMD:C_1210_3225Metric,Unpolarized capacitor
+U2,TLV1117LV33DCYR,Package_TO_SOT_SMD:SOT-223-3_TabPin2,"800mA Low-Dropout Linear Regulator, 3.3V fixed output, TO-220/TO-252/TO-263/SOT-223"
+C7,10u / 10V,Capacitor_SMD:C_0805_2012Metric,Unpolarized capacitor
+C8,10u / 10V,Capacitor_SMD:C_0805_2012Metric,Unpolarized capacitor
+R1,1k,Resistor_SMD:R_0805_2012Metric,Resistor
+D2,GREEN / POWER,LED_SMD:LED_0805_2012Metric,Light emitting diode
+J2,POWER OUT,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,"Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+TP3,5V,TestPoint:TestPoint_Pad_D2.0mm,test point
+TP4,3V3,TestPoint:TestPoint_Pad_D2.0mm,test point
+U3,STM32F407VET6,Package_QFP:LQFP-100_14x14mm_P0.5mm,"STMicroelectronics Arm Cortex-M4 MCU, 512KB flash, 192KB RAM, 168 MHz, 1.8-3.6V, 82 GPIO, LQFP100"
+C9,100n / 50V,Capacitor_SMD:C_0805_2012Metric,Unpolarized capacitor
+C10,100n / 50V,Capacitor_SMD:C_0805_2012Metric,Unpolarized capacitor
+C11,100n / 50V,Capacitor_SMD:C_0805_2012Metric,Unpolarized capacitor
+C12,100n / 50V,Capacitor_SMD:C_0805_2012Metric,Unpolarized capacitor
+C13,100n / 50V,Capacitor_SMD:C_0805_2012Metric,Unpolarized capacitor
+C14,100n / 50V,Capacitor_SMD:C_0805_2012Metric,Unpolarized capacitor
+C15,4.7u / 10V,Capacitor_SMD:C_0805_2012Metric,Unpolarized capacitor
+C16,100n / 50V,Capacitor_SMD:C_0805_2012Metric,Unpolarized capacitor
+R2,0R,Resistor_SMD:R_0805_2012Metric,Resistor
+C17,100n / 50V,Capacitor_SMD:C_0805_2012Metric,Unpolarized capacitor
+C18,1u / 10V,Capacitor_SMD:C_0805_2012Metric,Unpolarized capacitor
+C19,2.2u / 10V,Capacitor_SMD:C_0805_2012Metric,Unpolarized capacitor
+C20,2.2u / 10V,Capacitor_SMD:C_0805_2012Metric,Unpolarized capacitor
+R3,10k,Resistor_SMD:R_0805_2012Metric,Resistor
+R4,10k,Resistor_SMD:R_0805_2012Metric,Resistor
+JP1,BOOT0 HIGH,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"Jumper, 2-pole, open"
+R5,10k,Resistor_SMD:R_0805_2012Metric,Resistor
+C21,100n / 50V,Capacitor_SMD:C_0805_2012Metric,Unpolarized capacitor
+SW1,RESET,,Choose actual push-button footprint before PCB.
+U4,STLINK-V3MODS,,"Genuine solder-down STLINK-V3MODS, 32 castellated pads, USB Micro-B already on module. Verify mechanical footprint from UM2502."
+JP2,FIT FOR DEBUG,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"Jumper, 2-pole, open"
+JP3,FIT FOR DEBUG,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"Jumper, 2-pole, open"
+JP4,FIT FOR DEBUG,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"Jumper, 2-pole, open"
+JP5,FIT FOR DEBUG,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"Jumper, 2-pole, open"
+JP6,FIT FOR DEBUG,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"Jumper, 2-pole, open"
+J3,EXT SWD / 2.54mm,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical,"Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"

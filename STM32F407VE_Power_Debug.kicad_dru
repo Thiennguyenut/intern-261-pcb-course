@@ -1,0 +1,6 @@
+(version 1)
+
+# USB-C J11: the footprint puts its GND shell pads 0.194 mm from the connector's own NPTH locating holes.
+(rule "J11 internal hole clearance"
+  (constraint hole_clearance (min 0.19mm))
+  (condition "A.memberOfFootprint('J11') && B.memberOfFootprint('J11')"))

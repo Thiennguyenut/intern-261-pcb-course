@@ -1,0 +1,2236 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "ce2c3112-7376-40e2-8034-91221db8bc2f")
+	(paper "A4")
+	(title_block
+		(title "STM32F407VET6 - SPI - micro SD")
+		(date "2026-10-13")
+		(rev "1.0")
+		(company "ML IoT Lab")
+	)
+	(lib_symbols
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Reference:Micro_SD_Card_Det2_Project"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J10"
+				(at -3.81 24.13 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.05 1.05)
+					)
+				)
+			)
+			(property "Value" "Micro_SD_Card_Det2"
+				(at 2.58 20.955 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.05 1.05)
+					)
+				)
+			)
+			(property "Footprint" "Connector_Card:microSD_HC_Molex_104031-0811"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.05 1.05)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/104/104031/1040310811_sd.pdf"
+				(at 0.508 26.67 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.05 1.05)
+					)
+				)
+			)
+			(property "Description" "Molex 1040310811 microSD push-pull socket. SPI at 3V3. 9/10 mechanical switch closes when card inserted; SH to ground."
+				(at -2.794 29.718 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.05 1.05)
+					)
+				)
+			)
+			(property "ki_keywords" "connector SD microsd"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "microSD*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Micro_SD_Card_Det2_Project_0_1"
+				(polyline
+					(pts
+						(xy -8.89 -8.89) (xy -8.89 11.43) (xy -1.27 11.43) (xy 2.54 15.24) (xy 3.81 15.24) (xy 3.81 13.97)
+						(xy 6.35 13.97) (xy 7.62 15.24) (xy 20.32 15.24) (xy 20.32 -8.89) (xy -8.89 -8.89)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -7.62 10.795)
+					(end -5.08 9.525)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -7.62 8.255)
+					(end -5.08 6.985)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -7.62 5.715)
+					(end -5.08 4.445)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -7.62 3.175)
+					(end -5.08 1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -7.62 0.635)
+					(end -5.08 -0.635)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -7.62 -1.905)
+					(end -5.08 -3.175)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -7.62 -4.445)
+					(end -5.08 -5.715)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -7.62 -6.985)
+					(end -5.08 -8.255)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 16.51 15.24) (xy 16.51 16.51) (xy -19.05 16.51) (xy -19.05 -16.51) (xy 16.51 -16.51) (xy 16.51 -8.89)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Micro_SD_Card_Det2_Project_1_1"
+				(pin bidirectional line
+					(at -22.86 10.16 0)
+					(length 3.81)
+					(name "DAT2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -22.86 0 0)
+					(length 3.81)
+					(name "DAT3/CD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -22.86 -2.54 0)
+					(length 3.81)
+					(name "CMD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -22.86 5.08 0)
+					(length 3.81)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -22.86 -5.08 0)
+					(length 3.81)
+					(name "CLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -22.86 -10.16 0)
+					(length 3.81)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -22.86 -7.62 0)
+					(length 3.81)
+					(name "DAT0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -22.86 7.62 0)
+					(length 3.81)
+					(name "DAT1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -22.86 -12.7 0)
+					(length 3.81)
+					(name "DET_B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -22.86 2.54 0)
+					(length 3.81)
+					(name "DET_A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 -12.7 180)
+					(length 3.81)
+					(name "SHIELD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "SH"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(rectangle
+		(start 20.32 25.4)
+		(end 271.78 165.1)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c21b4a91-d71e-4f31-8bf0-48e46bf4b144")
+	)
+	(text "SPI2 - micro SD CARD"
+		(exclude_from_sim no)
+		(at 25.4 29.21 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left top)
+		)
+		(uuid "a8cbd2de-d278-41f0-949f-ab2e064517ca")
+	)
+	(junction
+		(at 99.06 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0187342f-f108-4a6b-8e73-7df5a3ff11ef")
+	)
+	(junction
+		(at 109.22 110.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "793d2a06-b38e-4a2d-82bf-8b2289aa63a6")
+	)
+	(junction
+		(at 118.11 107.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a19cd63d-682d-4199-a78d-d02a107dd7ac")
+	)
+	(junction
+		(at 134.62 123.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b4321dda-d310-4e23-ad44-661046f388f4")
+	)
+	(junction
+		(at 88.9 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d3aeff77-0c0e-4c83-8b2f-e13829b3db2a")
+	)
+	(wire
+		(pts
+			(xy 88.9 85.09) (xy 88.9 118.11)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "047c28de-2711-472c-bcf2-9a66967c8dd4")
+	)
+	(wire
+		(pts
+			(xy 134.62 123.19) (xy 139.7 123.19)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "08a121d8-cca6-4b4c-881c-0e3d23d0dd77")
+	)
+	(wire
+		(pts
+			(xy 182.88 123.19) (xy 186.69 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ffa0ead-77bc-4acd-befa-ddb93dbaea84")
+	)
+	(wire
+		(pts
+			(xy 88.9 77.47) (xy 88.9 72.39)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "1c6c64df-cdf5-4fe1-ae72-b4d6004a4508")
+	)
+	(wire
+		(pts
+			(xy 135.89 85.09) (xy 135.89 100.33)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "22ed8a2d-0304-427e-bb39-5991438ed11f")
+	)
+	(wire
+		(pts
+			(xy 99.06 113.03) (xy 139.7 113.03)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "33dc9183-e0a1-405f-a585-8872d1f0d8ac")
+	)
+	(wire
+		(pts
+			(xy 99.06 85.09) (xy 99.06 113.03)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "354addd5-5aa8-4c97-b981-773448009c7c")
+	)
+	(wire
+		(pts
+			(xy 118.11 77.47) (xy 118.11 72.39)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "5aab3a5a-e045-4a58-ab31-07da7ba45da1")
+	)
+	(wire
+		(pts
+			(xy 172.72 60.96) (xy 172.72 55.88)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "67d01dcd-74ba-4e58-90b2-2c8bb3cd5b02")
+	)
+	(wire
+		(pts
+			(xy 85.09 118.11) (xy 88.9 118.11)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "7020bfc6-2799-40f8-9e9d-a9d4443ca36e")
+	)
+	(wire
+		(pts
+			(xy 118.11 107.95) (xy 116.84 107.95)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "7afe4c2d-e215-4e49-8a8a-b63e3e3af75f")
+	)
+	(wire
+		(pts
+			(xy 151.13 68.58) (xy 151.13 73.66)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "868dc7a1-d6d7-4685-aa88-476a5cc938c8")
+	)
+	(wire
+		(pts
+			(xy 118.11 107.95) (xy 139.7 107.95)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "877db1ac-6577-48cd-aaaf-e0ea56be58ab")
+	)
+	(wire
+		(pts
+			(xy 99.06 113.03) (xy 97.79 113.03)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "9609227b-95fe-4469-b389-09fe57f8f645")
+	)
+	(wire
+		(pts
+			(xy 109.22 85.09) (xy 109.22 110.49)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "99eb7243-7e43-4707-86e5-df8dc01d8e1f")
+	)
+	(wire
+		(pts
+			(xy 109.22 110.49) (xy 107.95 110.49)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "9e81760f-2691-433b-8491-51d48fa72dd7")
+	)
+	(wire
+		(pts
+			(xy 127 85.09) (xy 127 102.87)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "a8cb6a72-cdef-4ce4-9f86-95696553271b")
+	)
+	(wire
+		(pts
+			(xy 172.72 68.58) (xy 172.72 73.66)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "aabed712-90d1-4253-bbe1-0821d70f5f8b")
+	)
+	(wire
+		(pts
+			(xy 99.06 77.47) (xy 99.06 72.39)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "aba6b8d9-038e-4c88-b74a-c44863a2491e")
+	)
+	(wire
+		(pts
+			(xy 139.7 110.49) (xy 109.22 110.49)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "ae73fa49-516e-48d1-bb1e-cce0880085ac")
+	)
+	(wire
+		(pts
+			(xy 109.22 77.47) (xy 109.22 72.39)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "b243cf4f-9f74-4678-b6ae-6a62e9c60e7b")
+	)
+	(wire
+		(pts
+			(xy 135.89 100.33) (xy 139.7 100.33)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "b6365308-0880-4a17-be8b-e05de872236e")
+	)
+	(wire
+		(pts
+			(xy 151.13 60.96) (xy 151.13 55.88)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "b7072873-9341-40ae-9438-3a528c2d4449")
+	)
+	(wire
+		(pts
+			(xy 127 102.87) (xy 139.7 102.87)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "b9e83f4e-c31b-48a2-99cc-d37427c78561")
+	)
+	(wire
+		(pts
+			(xy 127 77.47) (xy 127 72.39)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "c01b03dc-3b23-4bed-9447-bd0f0f10c6ca")
+	)
+	(wire
+		(pts
+			(xy 135.89 77.47) (xy 135.89 72.39)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "d4f629b1-9143-4413-b59c-f6aa51682633")
+	)
+	(wire
+		(pts
+			(xy 134.62 120.65) (xy 139.7 120.65)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "d924eb51-1a0d-4cc4-89c4-d014a620975a")
+	)
+	(wire
+		(pts
+			(xy 88.9 118.11) (xy 139.7 118.11)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "dc22366b-ffd0-43ed-8e41-b618548f09e7")
+	)
+	(wire
+		(pts
+			(xy 133.35 123.19) (xy 134.62 123.19)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "f3418730-d3b1-46fa-88ab-b299688a4ac3")
+	)
+	(wire
+		(pts
+			(xy 139.7 105.41) (xy 127 105.41)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "f95bb8e1-26d6-46e2-b7ab-8b709294620e")
+	)
+	(wire
+		(pts
+			(xy 134.62 120.65) (xy 134.62 123.19)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "fe6ca8fb-319c-4f9c-afcf-8c198e930e44")
+	)
+	(wire
+		(pts
+			(xy 118.11 85.09) (xy 118.11 107.95)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "ffa4fc9d-af47-4cf4-9ffa-7b6184bb8e0a")
+	)
+	(global_label "+3V3"
+		(shape bidirectional)
+		(at 88.9 72.39 90)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left)
+		)
+		(uuid "090f4869-c21f-44dc-ad3b-b0d98b44cb4e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 88.9 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+	)
+	(global_label "PB14"
+		(shape bidirectional)
+		(at 85.09 118.11 180)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify right)
+		)
+		(uuid "2148ba99-4428-4a8e-9083-e687a088d94c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 85.09 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+	)
+	(global_label "+3V3"
+		(shape bidirectional)
+		(at 99.06 72.39 90)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left)
+		)
+		(uuid "267ca8b0-8e57-478a-bf26-2a88663abef5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 99.06 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+	)
+	(global_label "+3V3"
+		(shape bidirectional)
+		(at 135.89 72.39 90)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left)
+		)
+		(uuid "29418b5e-bf95-44a6-8940-5263a72bf2b1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 135.89 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 172.72 73.66 270)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify right)
+		)
+		(uuid "313b4502-c4dc-4906-8425-bfba9b9645cf")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 172.72 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+	)
+	(global_label "PB15"
+		(shape bidirectional)
+		(at 97.79 113.03 180)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify right)
+		)
+		(uuid "4074a9c1-51b5-4ebc-ac0e-7b4439750c35")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 97.79 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+	)
+	(global_label "PD9"
+		(shape bidirectional)
+		(at 116.84 107.95 180)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify right)
+		)
+		(uuid "4c8c8b42-7a35-48a7-9481-06cbc379386a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 116.84 107.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+	)
+	(global_label "+3V3"
+		(shape bidirectional)
+		(at 109.22 72.39 90)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left)
+		)
+		(uuid "59695d3b-23ff-46c4-9db7-d76798ca4668")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.22 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+	)
+	(global_label "PB13"
+		(shape bidirectional)
+		(at 139.7 115.57 180)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify right)
+		)
+		(uuid "883f5275-6909-44cf-9312-f348f05c9f6e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+	)
+	(global_label "+3V3"
+		(shape bidirectional)
+		(at 172.72 55.88 90)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left)
+		)
+		(uuid "895ee35e-f74e-4e8c-a8a6-47a5a27485e1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 172.72 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 186.69 123.19 0)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left)
+		)
+		(uuid "89d11603-0cc2-4149-bb66-f9feb3cd125f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 186.69 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+	)
+	(global_label "+3V3"
+		(shape bidirectional)
+		(at 127 72.39 90)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left)
+		)
+		(uuid "92e3d212-d4c8-4003-b888-62e9c494384d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 127 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 151.13 73.66 270)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify right)
+		)
+		(uuid "962580d1-4139-4fbf-956a-ae2cfa5a2e7e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 151.13 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+	)
+	(global_label "+3V3"
+		(shape bidirectional)
+		(at 151.13 55.88 90)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left)
+		)
+		(uuid "a259d419-d723-48da-9c10-675a1d78bcab")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 151.13 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+	)
+	(global_label "+3V3"
+		(shape bidirectional)
+		(at 127 105.41 180)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify right)
+		)
+		(uuid "a3bbeecb-e594-4aaa-9650-a470b5ff0c42")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 127 105.41 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 133.35 123.19 180)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify right)
+		)
+		(uuid "b3458902-87e7-499a-9820-e7418086b4d2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 133.35 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+	)
+	(global_label "PD8"
+		(shape bidirectional)
+		(at 107.95 110.49 180)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify right)
+		)
+		(uuid "d2ac083c-8f6b-429a-a83e-73fbd22622dc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 107.95 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+	)
+	(global_label "+3V3"
+		(shape bidirectional)
+		(at 118.11 72.39 90)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left)
+		)
+		(uuid "d7bc5f3f-fa2d-46be-9aae-fce3e43c4962")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 118.11 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 88.9 81.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0594626e-1ee9-4f17-a66e-6c7f9baa1fa0")
+		(property "Reference" "R32"
+			(at 91.186 80.772 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10K"
+			(at 91.186 83.312 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 88.9 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Description" "Populated pull-up on microSD CMD or DAT0..DAT3 to 3V3; 10k per SD bus guidance."
+			(at 88.9 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d8bc06ae-0052-4fd1-a3df-9f1ebeaf86ba")
+		)
+		(pin "2"
+			(uuid "92ee021f-daf6-49e2-83ba-5f18b5c9d891")
+		)
+		(instances
+			(project "STM32F407VE_Power_Debug"
+				(path "/2fa94a4a-9797-4412-ad0a-306dd7b4842e"
+					(reference "R32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Reference:Micro_SD_Card_Det2_Project")
+		(at 162.56 110.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "46a5af2b-e60b-4d63-9053-5b627f0bb105")
+		(property "Reference" "J10"
+			(at 145.034 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Value" "Micro_SD_Card_Det2"
+			(at 151.424 92.075 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Footprint" "Connector_Card:microSD_HC_Molex_104031-0811"
+			(at 162.56 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/104/104031/1040310811_sd.pdf"
+			(at 163.068 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Description" "Molex 1040310811 microSD push-pull socket. SPI at 3V3. 9/10 mechanical switch closes when card inserted; SH to ground."
+			(at 159.766 80.772 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "30de30b4-eff7-4fde-bd6a-ff65c7826bd7")
+		)
+		(pin "2"
+			(uuid "dd09a9e5-5778-4787-a42e-f2376630968a")
+		)
+		(pin "3"
+			(uuid "5b002f3e-4508-4125-acc1-9bdce1bef349")
+		)
+		(pin "4"
+			(uuid "da23756e-f03e-4f0e-bad0-314946bb3d78")
+		)
+		(pin "5"
+			(uuid "2a54bcfa-90c8-499c-8bf4-a3a434ed8c81")
+		)
+		(pin "6"
+			(uuid "6e59ec22-ccb7-4fc8-b884-a3be0f7f151c")
+		)
+		(pin "7"
+			(uuid "6fa0197f-bb46-4be3-a9ea-e6c8fe9dddd9")
+		)
+		(pin "8"
+			(uuid "3944260b-e5dc-4307-9f7e-f244878cb2ca")
+		)
+		(pin "9"
+			(uuid "db664fcb-c5ab-49fc-9195-d65fb009dbf8")
+		)
+		(pin "10"
+			(uuid "d9ecd887-7521-4ccd-aa98-3a52e16f4db2")
+		)
+		(pin "SH"
+			(uuid "49e71323-399a-4b2b-82d3-fd73cd79a7ff")
+		)
+		(instances
+			(project "STM32F407VE_Power_Debug"
+				(path "/2fa94a4a-9797-4412-ad0a-306dd7b4842e"
+					(reference "J10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 118.11 81.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "59b1dc0e-575e-440b-9f14-4cb877e4a733")
+		(property "Reference" "R29"
+			(at 120.65 80.518 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10K"
+			(at 120.65 83.058 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 118.11 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 118.11 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Description" "Populated pull-up on microSD CMD or DAT0..DAT3 to 3V3; 10k per SD bus guidance."
+			(at 118.11 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "091e1b0c-7ad9-44cb-a17e-ec98ba453cab")
+		)
+		(pin "2"
+			(uuid "573626c6-524f-4244-8428-63e16c9755a3")
+		)
+		(instances
+			(project "STM32F407VE_Power_Debug"
+				(path "/2fa94a4a-9797-4412-ad0a-306dd7b4842e"
+					(reference "R29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 135.89 81.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5d2d7b1b-da8a-475f-afcf-943eea20fe97")
+		(property "Reference" "R27"
+			(at 138.176 80.518 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10K"
+			(at 138.176 83.058 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 135.89 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 135.89 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Description" "Populated pull-up on microSD CMD or DAT0..DAT3 to 3V3; 10k per SD bus guidance."
+			(at 135.89 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "46870725-ece3-4cf9-be21-46efe8f94656")
+		)
+		(pin "2"
+			(uuid "61f312a2-ae3f-4b4d-a05c-22db0df28b1f")
+		)
+		(instances
+			(project "STM32F407VE_Power_Debug"
+				(path "/2fa94a4a-9797-4412-ad0a-306dd7b4842e"
+					(reference "R27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 151.13 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6c5f9da6-a4b7-4aa9-a4ed-e2ef9ea1e005")
+		(property "Reference" "C33"
+			(at 154.94 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF / 16V"
+			(at 154.94 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 151.13 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 151.13 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Description" "Local X7R decoupling across J10.4 VDD and J10.6 VSS. Place close to socket."
+			(at 151.13 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "654ae101-1d01-45f6-8260-d0451c718a8f")
+		)
+		(pin "2"
+			(uuid "cb0ac33a-c145-4ae1-bad0-123bf158c257")
+		)
+		(instances
+			(project "STM32F407VE_Power_Debug"
+				(path "/2fa94a4a-9797-4412-ad0a-306dd7b4842e"
+					(reference "C33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 99.06 81.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8002e6e3-d376-43c1-94e9-bce2ad6e58ed")
+		(property "Reference" "R31"
+			(at 101.346 80.772 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10K"
+			(at 101.346 83.312 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 99.06 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Description" "Populated pull-up on microSD CMD or DAT0..DAT3 to 3V3; 10k per SD bus guidance."
+			(at 99.06 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d7e74aa2-3d91-485a-86ce-ae38f9cc6b53")
+		)
+		(pin "2"
+			(uuid "a3842b63-08c2-4f70-87b8-183dbdfb6d31")
+		)
+		(instances
+			(project "STM32F407VE_Power_Debug"
+				(path "/2fa94a4a-9797-4412-ad0a-306dd7b4842e"
+					(reference "R31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 127 81.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "be8908db-2a34-4043-8909-aa5eef9e3060")
+		(property "Reference" "R28"
+			(at 129.54 80.518 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10K"
+			(at 129.54 83.058 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 127 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 127 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Description" "Populated pull-up on microSD CMD or DAT0..DAT3 to 3V3; 10k per SD bus guidance."
+			(at 127 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aacdbd82-55fb-4618-823b-860368d202f1")
+		)
+		(pin "2"
+			(uuid "406ae737-1b13-49fd-9c8a-f5df853f3ac7")
+		)
+		(instances
+			(project "STM32F407VE_Power_Debug"
+				(path "/2fa94a4a-9797-4412-ad0a-306dd7b4842e"
+					(reference "R28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 172.72 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f51b3d41-5664-4947-a851-5d7ab2840527")
+		(property "Reference" "C34"
+			(at 176.53 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF / 16V"
+			(at 176.53 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 172.72 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 172.72 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Description" "X7R local bulk for SD current transients; starting value, verify effective capacitance and 3V3 rail/load transient with selected card."
+			(at 172.72 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a543ea43-6504-4404-9f27-dcc045f678db")
+		)
+		(pin "2"
+			(uuid "457e10a3-52e1-4171-8932-b03552d116af")
+		)
+		(instances
+			(project "STM32F407VE_Power_Debug"
+				(path "/2fa94a4a-9797-4412-ad0a-306dd7b4842e"
+					(reference "C34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 109.22 81.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fcffb43d-26b6-4d1c-b2dc-690b9285ce72")
+		(property "Reference" "R30"
+			(at 111.506 80.772 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10K"
+			(at 111.506 83.312 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 109.22 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Description" "Populated pull-up on microSD CMD or DAT0..DAT3 to 3V3; 10k per SD bus guidance."
+			(at 109.22 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fb2a7fff-96c8-426b-a3fc-c772aaafcc99")
+		)
+		(pin "2"
+			(uuid "33d179ba-12f9-4762-9e0f-75217d0b19c4")
+		)
+		(instances
+			(project "STM32F407VE_Power_Debug"
+				(path "/2fa94a4a-9797-4412-ad0a-306dd7b4842e"
+					(reference "R30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "4")
+		)
+	)
+)

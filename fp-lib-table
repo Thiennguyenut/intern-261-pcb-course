@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "PCB_Task") (type "KiCad") (uri "${KIPRJMOD}/PCB_Task.pretty") (options "") (descr "Project footprints - MQ-2 based on Winsen manual"))
+	(lib (name "Library.MLIoTLab") (type "KiCad") (uri "${KIPRJMOD}/Library.MLIoTLab.pretty") (options "") (descr ""))
+)
