@@ -9230,7 +9230,7 @@
 			(uuid "c3d3cb80-e309-476e-b896-3a1d14e78e44")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EasyEDA_Downloads/EasyEDA.3dshapes/SIM-SMD_8P-1040310811.wrl"
+		(model "${KIPRJMOD}/library/3dmodels/SIM-SMD_8P-1040310811.wrl"
 			(offset
 				(xyz 0.033 0.013 0)
 			)
@@ -12650,7 +12650,7 @@
 			(uuid "a06192ac-dc32-4540-8319-30566b97f5bd")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3D_Models/ST_STLINK-V3MODS_MB1467_preview.wrl"
+		(model "${KIPRJMOD}/library/3dmodels/ST_STLINK-V3MODS_MB1467_preview.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12958,7 +12958,7 @@
 			(uuid "f3dbeae7-dd65-4739-b1ba-65d17d972c55")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EasyEDA_Downloads/EasyEDA.3dshapes/HTSSOP-16_L5.0-W4.4-H1.2-LS6.4-P0.65.step"
+		(model "${KIPRJMOD}/library/3dmodels/HTSSOP-16_L5.0-W4.4-H1.2-LS6.4-P0.65.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -13903,7 +13903,7 @@
 			(uuid "6047a35b-a592-4732-9e5a-6740e0c1f7e3")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3D_Models/SameSky_PJ-102BH_preview.wrl"
+		(model "${KIPRJMOD}/library/3dmodels/SameSky_PJ-102BH_preview.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -31802,7 +31802,7 @@
 			(uuid "c9cdb026-3f05-471e-ae54-03967480e257")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EasyEDA_Downloads/EasyEDA.3dshapes/SENSOR-TH_MQ-2.step"
+		(model "${KIPRJMOD}/library/3dmodels/SENSOR-TH_MQ-2.step"
 			(offset
 				(xyz 0 0 0)
 			)

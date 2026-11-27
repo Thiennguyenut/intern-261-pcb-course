@@ -557,7 +557,7 @@
 		(uuid "7d0eba18-c5d9-428d-ba3b-57890af8d7d0")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/EasyEDA_Downloads/EasyEDA.3dshapes/SENSOR-TH_MQ-2.wrl"
+	(model "${KIPRJMOD}/library/3dmodels/SENSOR-TH_MQ-2.wrl"
 		(offset
 			(xyz 0 0 0)
 		)

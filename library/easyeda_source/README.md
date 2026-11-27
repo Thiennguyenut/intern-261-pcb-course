@@ -16,12 +16,12 @@ Nguồn của bộ dữ liệu là **JLCEDA/EasyEDA Official Library**. [JLCEDA]
 
 ## File và cách mở
 
-- EasyEDA.pretty chứa 5 footprint KiCad.
-- EasyEDA.3dshapes chứa 5 file STEP và 5 file WRL.
-- EasyEDA_source chứa 5 file JSON gốc từ API.
+- library/footprints/EasyEDA.pretty chứa 5 footprint KiCad.
+- library/3dmodels chứa các file STEP và WRL (gộp chung với model 3D khác của project).
+- library/easyeda_source (thư mục này) chứa 5 file JSON gốc từ API.
 - sources.json ghi mã linh kiện, UUID, nguồn và thông tin bản quyền.
 
-Trong KiCad, mở Preferences → Manage Footprint Libraries → Project Specific Libraries và thêm thư mục EasyEDA_Downloads/EasyEDA.pretty. Tên thư viện đề xuất là EasyEDA_Downloads. Đường dẫn model dùng ${KIPRJMOD}/EasyEDA_Downloads/EasyEDA.3dshapes để đi cùng project.
+Thư viện footprint đã được khai báo sẵn trong fp-lib-table với tên EasyEDA. Đường dẫn model dùng ${KIPRJMOD}/library/3dmodels để đi cùng project.
 
 ## Kiểm tra sơ bộ trước khi dùng
 

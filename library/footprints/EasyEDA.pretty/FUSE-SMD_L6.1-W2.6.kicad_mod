@@ -218,7 +218,7 @@
 		(uuid "8b8b1338-b4c0-4ad3-9fa3-53a866d62b62")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/EasyEDA_Downloads/EasyEDA.3dshapes/FUSE-SMD_L6.1-W2.6-H2.6.wrl"
+	(model "${KIPRJMOD}/library/3dmodels/FUSE-SMD_L6.1-W2.6-H2.6.wrl"
 		(offset
 			(xyz 0 0 0)
 		)

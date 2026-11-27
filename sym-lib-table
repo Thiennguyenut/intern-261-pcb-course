@@ -1,1 +1,1 @@
-(sym_lib_table (version 7) (lib (name "Reference") (type "KiCad") (uri "${KIPRJMOD}/Reference.kicad_sym") (options "") (descr "Bundled symbols for self-contained reference schematic")))
+(sym_lib_table (version 7) (lib (name "Reference") (type "KiCad") (uri "${KIPRJMOD}/library/symbols/Reference.kicad_sym") (options "") (descr "Bundled symbols for self-contained reference schematic")))

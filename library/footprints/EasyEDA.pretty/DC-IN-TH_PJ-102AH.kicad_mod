@@ -240,7 +240,7 @@
 		(uuid "be909f19-bb3d-4d2b-8ae3-206633d44f7a")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/EasyEDA_Downloads/EasyEDA.3dshapes/DC-IN-TH_PJ-102AH.wrl"
+	(model "${KIPRJMOD}/library/3dmodels/DC-IN-TH_PJ-102AH.wrl"
 		(offset
 			(xyz 0 0 0)
 		)

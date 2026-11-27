@@ -439,7 +439,7 @@
 		(uuid "232a98fd-6c28-44fb-935a-24f7ebfef67c")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/EasyEDA_Downloads/EasyEDA.3dshapes/COMM-SMD_STLINK-V3MODS_1.wrl"
+	(model "${KIPRJMOD}/library/3dmodels/COMM-SMD_STLINK-V3MODS_1.wrl"
 		(offset
 			(xyz 0 0 0)
 		)
